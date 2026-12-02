@@ -4,8 +4,8 @@ import { usePathname } from "next/navigation";
 import {
   FacebookIcon,
   FacebookShareButton,
-  TwitterShareButton,
   XIcon,
+  XShareButton,
 } from "react-share";
 
 const size = 45;
@@ -24,11 +24,11 @@ export default function SocialMediaShare({ title }: SocialMediaShareProps) {
   return (
     <div className="flex justify-end gap-2">
       <FacebookShareButton url={path} title={title}>
-        <FacebookIcon size={size} round />
+        <FacebookIcon size={size} />
       </FacebookShareButton>
-      <TwitterShareButton url={path} title={title}>
-        <XIcon size={size} round />
-      </TwitterShareButton>
+      <XShareButton url={path} text={title}>
+        <XIcon size={size} />
+      </XShareButton>
     </div>
   );
 }

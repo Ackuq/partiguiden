@@ -1,15 +1,14 @@
 {
   "https://www.liberalerna.se/politik/abort": {
     "opinions": [
-      "Grundlagsskydda aborträtten i Sverige",
       "Arbeta för att aborträtten erkänns som en mänsklig rättighet",
       "Stärka sexualundervisningen i skolan och säkerställa tillgång till preventivmedel och ungdomsmottagningar",
       "Stoppa samvetsklausuler och vårdvägran",
-      "Driva på för stärkt aborträtt inom EU och säkerställa att EU-medborgare kan få abort i andra EU-lände"
+      "Driva på för stärkt aborträtt inom EU och säkerställa att EU-medborgare kan få abort i andra EU-länder"
     ],
     "title": "Abort",
     "url": "https://www.liberalerna.se/politik/abort",
-    "updateDate": "2026-08-01T13:27:43.054Z",
+    "updateDate": "2026-12-11T23:03:43.021Z",
     "party": "L",
     "subject": "vard-och-omsorg"
   },
@@ -127,15 +126,14 @@
   },
   "https://www.liberalerna.se/politik/barnaktenskap": {
     "opinions": [
-      "Det har under lång tid funnits en mängd kryphål för att äktenskap där en av parterna är under 18 år erkänts, trots att det är olagligt att gifta sig med ett barn i Sverige. Om barn blivit bortgifta i sitt hemland händer det att svenska myndigheter räknar dem som gifta. För Liberalerna är det mycket enkelt. Ett barnäktenskap ska aldrig erkännas i Sverige. De som arrangerar ett ska få kännbara straff.",
-      "För oss liberaler är det självklart att alla barn har samma rättigheter i Sverige. Vi vill skärpa lagen så att inget barn under 18 år ska räknas som gift i vårt land. Myndigheter ska inte heller på andra sätt hjälpa till att upprätthålla barnäktenskap. Till exempel ska asylsökande bortgifta barn räknas som barn – inte placeras ihop med sin vuxna make.",
-      "Barnäktenskap handlar så gott som alltid om flickor som gifts bort med vuxna män. Vi måste se detta som en viktig fråga om jämställdhet och om flickors rättigheter. Samhällets signaler ska vara tydliga även när det gäller flickor från andra länder och kulturer.",
-      "Myndigheternas möjligheter att stödja utsatta barn och unga måste bli bättre. Det kan gälla allt från beskyddade till att det en skolelev berättar för sin skolsköterska inte behöver nå föräldrarna. För att stärka barn och unga ska de tidigt få kunskap om sina rättigheter. De ska veta att samhället står på deras sida.",
-      "Att tvinga ett barn att ingå i ett äktenskap ska vara ett grovt brott. Lagen om barnäktenskapsbrott behöver stärkas. Än i dag kan man medverka till ett barnäktenskap ostraffat. Även försök till vilseledande till tvångsäktenskapsresa ska kriminaliseras, därtill ska den som tar hjälp av någon för att ordna ett barnäktenskap också straffas. Att frånta någon dess barndom ska ses som det allvarliga brott det är."
+      "Vi ska aldrig erkänna ett barnäktenskap i Sverige.",
+      "Asylsökande bortgifta barn ska vi räkna som barn och vi ska inte placera dem ihop med sin vuxna make.",
+      "Barn och unga ska tidigt få kunskap om sina rättigheter.",
+      "Medverkan till ett barnäktenskap ska vara kriminaliserat."
     ],
     "title": "Barnäktenskap",
     "url": "https://www.liberalerna.se/politik/barnaktenskap",
-    "updateDate": "2026-08-01T13:28:16.085Z",
+    "updateDate": "2026-12-11T23:03:44.942Z",
     "party": "L",
     "subject": "lag-och-ratt"
   },
@@ -153,21 +151,6 @@
     "party": "L",
     "subject": "miljo-och-klimat"
   },
-  "https://www.liberalerna.se/politik/barns-rattigheter-2": {
-    "opinions": [
-      "Alla barn förtjänar en bra start i livet med kärlek, trygghet, omsorg och hjälp på vägen till vuxenlivet. För en del barn och ungdomar är livet dock inte så enkelt. När föräldrarna brister i sin omsorg måste samhället finnas där. Kommunernas socialtjänst har det yttersta ansvaret för att säkra att barn som far illa får skydd och stöd.",
-      "I alla frågor som rör barn ska barnets bästa alltid vara utgångspunkten. FN:s konvention om barnets rättigheter är idag svensk lag men mer behöver göras för att se till att konventionen till fullo förverkligas. Barn måste få komma bättre till tals än vad de gör idag och vuxenvärlden måste bli bättre på att lyssna på barnen och ta in vad de säger.",
-      "Barns rättigheter i vården måste tas vara på bättre. Barn ska få tillgång till den vård de behöver, kunna vara delaktiga i sin vård och få inflytande i takt med ålder och mognad.",
-      "Barnrätten måste alltid gå före föräldrarätten. Familjelagstiftningen måste utgå mer från barnens perspektiv än vad som görs idag. Därför vill vi komplettera föräldrabalken med en barnbalk.",
-      "Inget barn i Sverige ska fara illa. Därför fortsätter vi driva kampen mot alla former av våld mot barn inklusive hedersförtryck och för att stärka alla barns rättigheter.",
-      "Utsatta barn ska få hjälp och stöd att hitta rätt igen och barn som befinner sig i samhällets vård måste alltid få tillgång till rättigheter de har rätt till. Tidig upptäck av barn som behöver samhällets extra stöd är fundamentalt för att hjälpen ska bli så bra som möjlig. BVC och socialtjänsten behöver därför förstärka sina hembesöksprogram och förskolan måste bli bättre på att upptäcka vilka barn som far illa. Samhället ska alltid stå på barnets sida."
-    ],
-    "title": "Barns rättigheter",
-    "url": "https://www.liberalerna.se/politik/barns-rattigheter-2",
-    "updateDate": "2026-08-01T13:28:17.435Z",
-    "party": "L",
-    "subject": "familjen"
-  },
   "https://www.liberalerna.se/politik/biobranslen": {
     "opinions": [
       "Biobränslen som produceras hållbart har stor potential att ersätta fossila bränslen. En stor del av industrins, transportsektorns och fjärrvärmens användning av fossila bränslen är redan utbytt mot biobränslen. Framåt behöver vi börja frigöra biobränslen till användning där det är ont om alternativ – flyg, sjöfart, jordbruksmaskiner och tunga transporter långt från de stora vägarna.",
@@ -184,15 +167,14 @@
   },
   "https://www.liberalerna.se/politik/cykling": {
     "opinions": [
-      "Allt fler upptäcker hur smidigt det är att cykla, samtidigt som det är bra för hälsan och miljön. Men dagens trafiksystem är inte anpassat till den växande cyklismen. Det skapar otrygghet när cyklar, bilar och gående trängs i samma gaturum och det finns för få cykelbanor i städerna och mellan olika samhällen. Vi vill ändra på detta så att det blir lättare och tryggare att cykla. Nätet av cykelbanor måste byggas ut och trafikreglerna anpassas för en säker trafikmiljö.",
-      "Cykeln är idag ett självklart alternativ i många människors vardag. Ett problem för många cyklister är att det finns alltför många ogenomtänkta trafikmiljöer och inte någon sammanhållen cykelplanering. Det är inte rimligt att standarden på cykelvägarna försämras vid en kommungräns. Vi vill se flera sammanhängande regionala cykelstråk för att göra det lättare att cykla långa sträckor.",
-      "Det måste bli enklare att ta med cykeln i kollektivtrafiken. Detta är något som avgörs i respektive region, men Liberalerna är ofta pådrivande. Kombinationen av kollektivtrafik och cykel innebär ett verkligt alternativ till bilen. Ju fler som kan ta med cykeln i kollektivtrafiken, desto fler kan låta bilen stå.",
-      "Cyklisternas säkerhet måste öka. Det har visat sig att där motorfordon och cyklister delar vägbana ökar risken för cykelolyckor vid omkörning. Inför ett hastighetsberoende avstånd vid omkörning av cyklister. De tyska regler som föreskriver att omkörning av cyklister endast får göras med ett säkerhetsavstånd på minst 1,5 meter i tätorter och 2 meter utanför tätorter, skulle kunna stå som modell.",
-      "Cyklister behöver, precis som bilister, tydlig skyltning som underlättar orienteringen. Staten bör samverka med kommunerna så att skyltningen ges en enhetlig utformning i hela landet. Elsparkcykeln är ett klimatsmart sätt att resa samtidigt som det behövs ett väl fungerande regelverk för att undvika dess negativa effekter för gångtrafikanter, framför allt i stadsmiljön."
+      "Se en sammanhållen cykelplanering.",
+      "Göra det enklare att ta med cykeln i kollektivtrafiken.",
+      "Införa ett hastighetsberoende avstånd vid omkörning av cyklister.",
+      "Utforma cykelskyltningen enhetligt i hela landet."
     ],
     "title": "Cykling",
     "url": "https://www.liberalerna.se/politik/cykling",
-    "updateDate": "2026-08-01T13:28:17.289Z",
+    "updateDate": "2026-12-11T23:03:43.854Z",
     "party": "L",
     "subject": "infrastruktur-och-trafik"
   },
@@ -212,15 +194,15 @@
   },
   "https://www.liberalerna.se/politik/demokrati": {
     "opinions": [
-      "De senaste årtiondena har demokratin pressats tillbaka, både globalt och i Europa. Även om demokratin fungerar bra i Sverige är den inte osårbar. I ett krisläge skulle den svenska demokratin snabbt kunna avvecklas. Därför arbetar vi liberaler för att stärka skyddet för demokratin i Sverige och i EU, och vi vill öka stödet till demokratiförkämpar i ofria länder.",
-      "Liberalismen föddes ur arbetet för demokrati och frihet. När du står bakom valskärmen med valsedlar och kuvert, har du bokstavligen makten i din hand. Det är en frihet värd att försvaras. Men i dag är grundlagen så svag att det skulle gå fort att avskaffa Sveriges demokrati i ett krisläge. Liberalerna vill stärka grundlagsskyddet för demokratin som system.",
-      "I en demokrati måste individens rättigheter skyddas, så att statens makt inte missbrukas. I många länder finns det författningsdomstolar som ser till att det inte införs lagar och regler som kränker de rättigheter som skyddas i grundlagen. Det är dags att Sverige också inför en författningsdomstol.",
-      "Demokrati är det enda system som kan förenas med mänskliga fri- och rättigheter. Sveriges utrikespolitik ska arbeta aktivt för demokratisering och vi ska ge ökat stöd till demokratiförkämpar i ofria länder. Jämställdhet och respekt för hbtqi-personer och minoritetsgrupper är en del av demokratin.",
-      "Europeiska unionen bygger på demokratin. När medlemsländer kränker rättsstaten och människors fri- och rättigheter måste EU agera kraftfullt. EU ska inte skicka en euro till regeringar som vägrar följa demokratiska principer. I mycket allvarliga fall ska landet förlora sin rösträtt i EU:s ministerråd."
+      "Stärka grundlagsskyddet för att säkerställa att Sveriges demokrati inte kan avskaffas i ett krisläge.",
+      "Införa en författningsdomstol som skyddar individens fri- och rättigheter.",
+      "Öka stödet till demokratiska rörelser och arbeta aktivt för demokratisering i ofria länder.",
+      "Säkerställa att jämställdhet och respekt för hbtqi-personer och minoriteters rättigheter är en självklar del av demokratin.",
+      "Ställa tydligare krav på EU:s medlemsländer att följa demokratiska principer och rättsstatens principer, med sanktioner mot länder som bryter mot dem."
     ],
     "title": "Demokrati",
     "url": "https://www.liberalerna.se/politik/demokrati",
-    "updateDate": "2026-08-01T13:28:16.864Z",
+    "updateDate": "2026-12-11T23:03:43.665Z",
     "party": "L",
     "subject": "demokrati"
   },
@@ -240,16 +222,15 @@
   },
   "https://www.liberalerna.se/politik/djurskydd": {
     "opinions": [
-      "Garantera djur ett värdigt liv och en anständig död",
-      "Värna beteskravet för mjölkkor",
+      "Fasa ut turbokycklingar",
+      "Värna kors betesrätt",
       "Begränsa djurtransporter och införa artspecifika tidsgränser",
-      "Minska användningen av antibiotika i djurhållningen",
-      "Driva på för starkare djurskydd i hela EU",
-      "Avveckla den återstående minkuppfödningen i Sverige"
+      "Minska användningen av antibiotika i djurhållningen och driva på för starkare djurskydd i hela EU",
+      "Tack vare Liberalerna har Sverige avvecklat minkuppfödningen i Sverige."
     ],
     "title": "Djurskydd",
     "url": "https://www.liberalerna.se/politik/djurskydd",
-    "updateDate": "2026-08-01T13:27:44.363Z",
+    "updateDate": "2026-12-11T23:03:46.573Z",
     "party": "L",
     "subject": "jordbruk-jakt-och-fiske"
   },
@@ -270,58 +251,26 @@
   },
   "https://www.liberalerna.se/politik/elevhalsa": {
     "opinions": [
-      "Elever som mår dåligt eller lider av psykisk ohälsa behöver stöd. Elever som är trygga och mår bra presterar bättre i skolan. Elevhälsan fyller en viktig funktion. Det är därför vi menar att en satsning på en utbyggd elevhälsa kommer att hjälpa fler elever att prestera och lyckas i skolan.",
-      "Den psykiska ohälsan och stressen ökar bland barn och unga. Särskilt gäller det unga kvinnor som kan ha orimligt höga krav på sig själva och från sin omgivning. För att alla elever ska ges möjlighet att nå sina kunskapsmål är det viktigt att skolan har möjlighet att hjälpa och stötta dessa elever. Men det är idag alldeles för stora skillnader mellan kommuner och skolor. Det behövs tydligare statliga regler som garanterar elevhälsa och förtydligar dess vårduppdrag.",
-      "Elever som mår dåligt slussas alltför ofta mellan olika instanser. Det är särskilt olyckligt med tanke på att de istället borde få hjälp så fort som möjligt. För att motverka att elever i behov av vård faller mellan stolarna vill Liberalerna att alla skolhuvudmän ska ha avtal med sjukvården i syfte att stärka elevhälsoarbetet.",
-      "På skolan är det även viktigt att elevvårdsteamen har den kompetens som behövs för att ta hand om olika elever. Liberalerna vill exempelvis att elevhälsan i högre utsträckning ska knyta till sig fler experter, till exempel logopeder.",
-      "Elevhälsans uppdrag är brett. Medan vissa elever är i behov av ett plåster, behöver andra elever en famn att känna trygghet i. Det finns elever som älskar skolan lika mycket som de hatar sitt hem. Det är för dem Liberalerna vill att socialtjänsten ska kopplas till skolans elevvårdsteam – sekretessregler får inte bli ett hinder för samverkan och välbehövliga insatser."
+      "Bygga ut elevhälsan så att fler elever får stöd att må bra och nå sina kunskapsmål.",
+      "Införa tydligare statliga regler som garanterar alla elever tillgång till elevhälsa.",
+      "Säkerställa att elever snabbt får rätt hjälp och vård utan att bollas mellan olika instanser.",
+      "Kräva att alla skolhuvudmän har avtal med sjukvården för att stärka elevhälsoarbetet.",
+      "Ge elevhälsoteamen tillgång till fler kompetenser, exempelvis logopeder, och stärka samarbetet med socialtjänsten."
     ],
     "title": "Elevhälsa",
     "url": "https://www.liberalerna.se/politik/elevhalsa",
-    "updateDate": "2026-08-01T13:28:17.867Z",
+    "updateDate": "2026-12-11T23:03:46.184Z",
     "party": "L",
     "subject": "utbildning"
   },
-  "https://www.liberalerna.se/politik/eu-bra-dig": {
-    "opinions": [
-      "1. KÄMPAR FÖR FRED I HELA EUROPA",
-      "Tack vare EU har det länge varit fred inom unionens gränser – det var därför EU bildades. Sedan Rysslands invasion av Ukraina är freden i Europa hotad. Nu arbetar EU som enad front för att stötta Ukraina i kriget mot Ryssland och utökar sin försvarsförmåga för att fortsätta kämpa för fred i hela Europa.",
-      "2. BEKÄMPAR KLIMATFÖRÄNDRINGARNA",
-      "Tack vare EU arbetar medlemsländerna tillsammans för att minska EU:s utsläpp och nå netto nollutsläpp till 2050. Det gemensamma utsläppshandelssystemet gör att det kostar att släppa ut, och reglerna på EU-nivå gör att Europa har renare luft och vattendrag. Onödiga plastprodukter har förbjudits och fler steg ska tas.",
-      "3. BILLIGARE OCH FLER VALMÖJLIGHETER",
-      "Tack vare EU har vi friheten att köpa och sälja varor och tjänster utan dyra tullavgifter eller krångliga regler. Du kan nätshoppa från andra länder i Europa, och samma starka konsumentskydd gäller. EU:s frihandelsavtal med omvärlden gör det också billigare och enklare för både privatpersoner och företag att handla med andra länder.",
-      "4. ENKLARE OCH BILLIGARE ATT RESA",
-      "Tack vare EU behöver du inte visa pass när du reser och slippa långa köer till kontroller på flygplatser och tågstationer. Gemensamma regler för både tåg och flyg gör att du kan känna sig säker på din resa– oavsett om bolaget är svenskt, grekiskt eller irländskt. Samtidigt blir priserna lägre.",
-      "5. BILLIGARE ATT PRATA, SMS:A OCH SURFA",
-      "Tack vare den friare europeiska telefonmarknaden och slopade roamingavgifter har priserna på surf och internationella telefonsamtal fallit. Oavsett om du är i Tyskland eller Portugal kan du surfa och ringa fritt, precis som hemma i Sverige.",
-      "6. FLER FÅR SINA MÄNSKLIGA RÄTTIGHETER RESPEKTERADE",
-      "Tack vare EU finns ett långtgående arbete för att stärka mänskliga rättigheter i hela unionen. Idag är det vissa medlemsländer som försöker tumma på demokratiska principer och universella rättigheter. Då kan EU dra in ekonomiskt stöd ställa tuffa krav på förändringar. Money talks!",
-      "7. ENKLARE FÖR DIG SOM VILL BO, PLUGGA OCH JOBBA UTOMLANDS",
-      "Tack vare EU har du rätt att bo och jobba var du vill i hela unionen, och samtidigt behandlas på samma sätt som andra i det land du flyttat till. Det är enklare att studera på universitet i resten av Europa och få stöd för att göra det.",
-      "8. ENKLARE ATT FÅ VÅRD I HELA EUROPA",
-      "Tack vare EU-samarbetet har det blivit lättare att få vård för den som blir sjuk på semesterresan. Dessutom kan den som fastnar i en vårdkö i Sverige söka hjälp i något annat EU-land och snabbare få rätt behandling.",
-      "9. FRI RÖRLIGHET ÄVEN FÖR FILM OCH SERIER",
-      "EU har bestämt att de betaltjänster du har tillgång till i Sverige, ska du också ha tillgång till när du är i ett annat EU-land. Inga problem längre att kolla serier på semestern alltså.",
-      "10. LÖSER GEMENSAMMA PROBLEM TILLSAMMANS",
-      "Tack vare EU kan små länder samarbeta för att lösa gemensamma utmaningar. Exempelvis under Covid-19-pandemin när EU upphandlade vaccin gemensamt för ett billigare pris och mycket snabbare än om varje land hade gjort det på egen hand."
-    ],
-    "title": "EU – bra för dig",
-    "url": "https://www.liberalerna.se/politik/eu-bra-dig",
-    "updateDate": "2026-08-01T13:28:16.606Z",
-    "party": "L",
-    "subject": "europa"
-  },
   "https://www.liberalerna.se/politik/enkla-jobb": {
     "opinions": [
-      "Den största klyftan i vårt samhälle går mellan de som har ett jobb och de som inte har det. Långtidsarbetslösheten har ökat och Sverige ligger bland de länder med högst arbetslöshet. Det behövs sänkta skatter så det alltid lönar sig att arbeta och nya enkla jobb så fler kan komma i arbete.",
-      "Att ha ett jobb att gå till är att vara en del av samhället. Det är i våra fikarum, kontor och mötesrum som Sverige växer.",
-      "Ska fler få friheten att ha en egen lön måste det finnas jobb också för den som saknar utbildning, erfarenhet och kontakter. Vi vill införa en ny anställningsform med något lägre ingångslön och avskaffade arbetsgivaravgifter för unga och nyanlända. Vi kallar det för vad det är: ett inträdesjobb.",
-      "Det arbetsrättsliga skyddet för anställningsformen motsvarar en provanställning och lönen är 70 procent av lägstalönen inom branschen. Inträdesjobbet ska göra det lättare för den anställde att debutera på den vanliga arbetsmarknaden.",
-      "I dag lönar det sig inte att gå från bidrag till jobb. Vi vill ställa krav på att den som får försörjningsstöd också deltar i praktik och utbildning. Samtidigt föreslår vi generösa skattesänkningar för att den som arbetar ska få behålla en större andel av sin lön. Det är riktiga jobb, företagande och tillväxt som är vägen till egenmakt för fler."
+      "Införa en ny anställningsform, kallad inträdesjobb, med lägre ingångslön och avskaffade arbetsgivaravgifter för unga och nyanlända.",
+      "Satsa på riktiga jobb, företagande och tillväxt."
     ],
     "title": "Enkla jobb",
     "url": "https://www.liberalerna.se/politik/enkla-jobb",
-    "updateDate": "2026-08-01T13:28:17.515Z",
+    "updateDate": "2026-12-11T23:03:43.201Z",
     "party": "L",
     "subject": "jobb"
   },
@@ -595,14 +544,15 @@
   },
   "https://www.liberalerna.se/politik/hemtjanst": {
     "opinions": [
-      "Vård och hjälp i hemmet är viktigt för individens levnadsstandard, och utförare av hemtjänst måste hålla hög kvalitet i hela landet. Man ska kunna välja vilket företag som utför hemtjänsten och vilken typ av tjänster man behöver och vill ha, utan krånglig byråkrati. En lösning fungerar inte för alla. Det handlar om integritet, makten att själv kunna bestämma vem som stiger över tröskeln för att hjälpa i den privata vardagen.",
+      "Vård och hjälp i hemmet är viktigt för individens levnadsstandard, och utförare av hemtjänst måste hålla hög kvalitet i hela landet.",
+      "Man ska kunna välja vilket företag som utför hemtjänsten och vilken typ av tjänster man behöver och vill ha, utan krånglig byråkrati. En lösning fungerar inte för alla. Det handlar om integritet, makten att själv kunna bestämma vem som stiger över tröskeln för att hjälpa i den privata vardagen.",
       "Hemtjänsten är idag kommunal och kvaliteten ser väldigt olika ut beroende på var du bor i landet. Detta är ett problem. Vi vill att alla i landet ska vara garanterade grundläggande tjänster i hemtjänsten. Tjänster såsom att få komma ut i friska luften, ha tillgång till sociala aktiviteter och få mat lagad i hemmet.",
       "RUT-tjänster kan ersätta eller komplettera många tjänster som hemtjänsten gör idag, såsom städhjälp och inköp. Vi vill att äldre ska ha ett högre RUT-avdrag så att fler har råd att använda detta.",
       "Ny teknik skapar stora möjligheter, men vi är långsamma att ta till oss dessa. Vi vill att den moderna tekniken ska öka förutsättningarna för en aktiv och meningsfull tillvaro för den som behöver hemtjänst. Självklart måste allt detta vara anpassat efter varje persons enskilda vilja."
     ],
     "title": "Hemtjänst",
     "url": "https://www.liberalerna.se/politik/hemtjanst",
-    "updateDate": "2026-08-01T13:28:16.695Z",
+    "updateDate": "2026-12-11T23:03:46.641Z",
     "party": "L",
     "subject": "aldrepolitik"
   },
@@ -622,30 +572,29 @@
   },
   "https://www.liberalerna.se/politik/idrott": {
     "opinions": [
-      "Liberalerna vill ha en självständig idrottsrörelse med demokratiska värderingar som ger alla möjligheter till positiva upplevelser av idrott. Engagemanget och sammanhållningen inom idrottsrörelsen betyder mycket för samhället. Eftersom idrotten är en folkrörelse ska de egna medlemmarna bestämma och ta ansvar. Politikens uppgift är att skapa så goda förutsättningar för idrottsrörelsen som möjligt.",
-      "Liberalerna menar att det är viktigt att framhålla idrottens egenvärde. De flesta deltar i idrottslivet för att de vill idrotta, inte för att de vill skapa mervärden i form av förbättrad folkhälsa, minskad segregation eller stärkt tilltro till samhällsinstitutioner. Det är en aspekt som Liberalerna menar bör få en större plats inom idrottspolitiken, inte minst då idrottens egenvärde inte alltid värderas högt av externa finansiärer.",
-      "Att framhäva idrottens egenvärde betyder inte att mervärdet går förlorat – tvärtom! Liberalerna menar att idrotten har ett egenvärde i sig, och det ger upphov till flera mervärden för både individer som för samhället.",
-      "På lokal nivå utgör ofta idrottsföreningen en viktig källa till gemenskap, sammanhållning och ibland service, inte minst i glesbefolkade delar av landsbygden där både staten och andra aktörer ofta lyser med sin frånvaro. Det är därför betydelsefullt att så väl samhället som staten bidrar till att idrottsrörelsen får goda villkor och förutsättningar att växa.",
-      "Idrott, lek och rörelse är viktigt för alla, inte bara för dem som vill och kan elitsatsa. Idrottsrörelsen bör erbjuda verksamhet också för dem som inte vill tävla. Det är även viktigt att idrottsarenorna i Sverige anpassas för personer med funktionsnedsättningar så att alla kan vara en del av idrotten – både som aktiva och som publik."
+      "Värna en fri, självständig och demokratisk idrottsrörelse.",
+      "Stärka idrottens egenvärde inom idrottspolitiken.",
+      "Ge idrottsföreningar goda förutsättningar att växa i hela landet.",
+      "Skapa möjligheter att idrotta för alla, även för dem som inte vill tävla.",
+      "Göra idrottsarenor tillgängliga för personer med funktionsnedsättningar, både som aktiva och som publik."
     ],
     "title": "Idrott",
     "url": "https://www.liberalerna.se/politik/idrott",
-    "updateDate": "2026-08-01T13:28:16.812Z",
+    "updateDate": "2026-12-11T23:03:45.059Z",
     "party": "L",
     "subject": "kultur-media-och-idrott"
   },
   "https://www.liberalerna.se/politik/infrastruktur": {
     "opinions": [
-      "Vi vill rusta och bygg ut vägar och järnvägar för ökad trafiksäkerhet och för att möjliggöra längre, tyngre, tåg och lastbilar. Det ger färre transporter och goda miljöeffekter. Flaskhalsar som skapar trängsel och köer ska byggas bort. Vi vill satsa på regional cykelinfrastruktur och bredband, digital uppkoppling och postala tjänster i hela landet.",
-      "Väl fungerande kommunikationer är en grundläggande förutsättning för individens frihet, ett blomstrande näringsliv och öppna gränsöverskridande marknader. Kraven på arbetspendling ökar i takt med att arbetsgivare efterfrågar mer specifika kompetenser.",
-      "Sverige är till ytan EU:s tredje största land och det land som har längst avstånd mellan landsändarna. För att utveckla ett konkurrenskraftigt Sverige krävs fungerande infrastruktur. De långa avstånden i Sverige får aldrig bli hämmande för den svenska konkurrenskraften.",
-      "Infrastrukturinvesteringar ska följa fyrstegsprincipen för att använda statens medel effektivt. Vi vill utveckla de samhällsekonomiska kalkylmodellerna för infrastrukturinvesteringar. Vi tror inte på att ställa olika transportslag mot varandra; vi behöver både väg, järnväg, flyg, sjöfart och inte minst kollektivtrafik samt cykelbanor för att människor ska kunna arbetspendla, resa och för företagens varutransporter.",
-      "Lagstiftningen ska vara teknikneutral och inte förhindra teknikutvecklingen. Vi anser att lagstiftningen bör inriktas mer på funktionalitet i stället för att ställa teknikspecifika krav.",
-      "Utan utbyggd kollektivtrafik är det svårt att uppnå de nationella målen om klimat och tillgänglighet. En väl fungerande kollektivtrafik lägger grunden för att transportsystemet i Sverige fungerar och är centralt för att enkelt ta sig till jobb och skola."
+      "Rusta upp och bygga ut vägar och järnvägar för ökad trafiksäkerhet.",
+      "Möjliggöra längre och tyngre tåg och lastbilar för färre transporter.",
+      "Bygga bort flaskhalsar som skapar trängsel och köer.",
+      "Bygga ut kollektivtrafiken och den regionala cykelinfrastrukturen.",
+      "Säkerställa tillgång till bredband, digital uppkoppling och postala tjänster i hela landet."
     ],
     "title": "Infrastruktur och trafik",
     "url": "https://www.liberalerna.se/politik/infrastruktur",
-    "updateDate": "2026-08-01T13:28:16.940Z",
+    "updateDate": "2026-12-11T23:03:46.679Z",
     "party": "L",
     "subject": "infrastruktur-och-trafik"
   },
@@ -834,17 +783,15 @@
   },
   "https://www.liberalerna.se/politik/miljo-och-natur": {
     "opinions": [
-      "Naturen och den biologiska mångfalden måste bevaras. Ekosystemen och naturens bärkraft är en förutsättning för vår välfärd. För att våra barn och barnbarn ska kunna växa upp med samma möjligheter som vi har så måste vi skydda ekosystemen och värna den biologiska mångfalden. Klimatförändringarna innebär att insatserna för att skydda natur och miljö behöver stärkas.",
-      "Vi ska lämna en värld i ekologisk balans till kommande generationer. Vi liberaler tror på marknadsekonomin men marknaden fungerar inte alltid tillräckligt bra. Skyddet av natur och miljö kräver tydlig reglering. Vi behöver gemensamt finansiera insatser som bevarar värdefull natur som stränder och gammelskogar. Fjäll-, skogs- och kustområden samt sjöar och vattendrag med höga naturvärden ska ha ett starkt skydd.",
-      "Allemansrätten har stor betydelse och den ska vi vara rädda om. Att ha fritt tillträde till skog och mark är en viktig del av den svenska identiteten. Rätten får inte missbrukas.",
-      "Hotade djur och växter ska skyddas genom fridlysning och restaureringsinsatser.",
-      "Skogen binder kol och den är avgörande för den biologiska mångfalden. Särskilt värdefull skog behöver skyddas. Det behövs också sammanhängande skyddade områden.",
-      "Våra hav och vatten är i dåligt skick. De mest värdefulla havsområdena ska skyddas som marina reservat. Det behövs insatser för att förhindra att skräp och föroreningar, som plast och läkemedel, sprids i våra vatten.",
-      "Miljöförstöring och klimathot påverkar förutsättningarna för allt liv på jorden och stannar inte vid nationsgränser. Arbetet måste vara internationellt. Arbetet inom EU är avgörande för att kunna värna vår miljö och natur. Europa är den kontinent som bedriver det mest ambitiösa miljö- och klimatarbetet."
+      "Stärka skyddet av värdefull natur, biologisk mångfald och viktiga ekosystem, särskilt fjäll, gammelskogar, kust- och naturområden.",
+      "Skydda hotade djur och växter genom fridlysning och restaurering av naturmiljöer.",
+      "Säkerställa att särskilt värdefulla skogar får ett långsiktigt skydd och att skogsägare får skälig ersättning när brukandet begränsas.",
+      "Inrätta fler marina reservat och stoppa spridningen av plast, läkemedel och andra föroreningar i våra hav och vatten.",
+      "Stärka det internationella miljö- och klimatarbetet genom EU för att möta gränsöverskridande miljöproblem och klimathot."
     ],
     "title": "Miljö och natur",
     "url": "https://www.liberalerna.se/politik/miljo-och-natur",
-    "updateDate": "2026-08-01T13:28:17.081Z",
+    "updateDate": "2026-12-11T23:03:43.334Z",
     "party": "L",
     "subject": "miljo-och-klimat"
   },
@@ -1239,16 +1186,13 @@
   },
   "https://www.liberalerna.se/politik/strandskydd": {
     "opinions": [
-      "Sverige ska ha ett starkt generellt strandskydd. Samtidigt ska det bli mer flexibelt så att det går att bygga nära stränderna där exploateringstrycket är lågt. Det måste också bli möjligt att anlägga våtmarker och bevattningsdammar utan att strandskydd inträder. Skärgårdarnas lokalsamhällen måste utvecklas trots att de är populära besöksmål på sommaren.",
-      "Vi vill att strandskyddet reformeras. Det generella strandskyddet har gett alla tillgång till stränder och i viss mån gett känsliga ekosystem skydd. Men det har också samtidigt inneburit onödigt stora ingrepp i människors liv och frihet.",
-      "Stränderna måste kunna fungera som barnkammare åt djur och skydda växter i känsliga miljöer och alla ska kunna ha tillgång till stränder, men där exploateringstrycket inte är så hårt måste det bli tillåtet att bygga strandnära.",
-      "Vi behöver kunna återskapa våtmarker. Det är en klimatåtgärd, ett sätt att bekämpa övergödningen och inte minst viktigt för den biologiska mångfalden. Det behövs också bevattningsdammar för att klara längre torrperioder. Men många markägare tvekar idag. Därför ska varken dammar eller återskapade våtmarker ha strandskydd och det är helt orimligt att det inte varit möjligt att få tillåtelse att bygga i närheten av små sjöar, diken och konstgjorda vattendrag.",
-      "Ett generellt strandskydd är också ett stort hinder för möjligheten att bo, leva och driva företag i stora delar av Sverige. Kustsamhällen och skärgårdarnas kärnöar måste få utvecklas trots att de mitt i sommaren är populära besöksmål. Vill vi ha en levande landsbygd och ett serviceutbud för lokalbefolkning och turister kräver det i vissa fall att strandskyddet måste reformeras.",
-      "Liberalerna har medverkat till att regeringen tagit de första stegen för att avveckla det generella strandskyddet för de gröna näringarna såsom jordbruk och fiske, men är beredda att gå vidare i ett nästa steg att reformera strandskyddet."
+      "Reformera strandskyddet så att det bli mer flexibelt så att det går att bygga nära stränderna där exploateringstrycket är lågt.",
+      "Vi behöver återställa våtmarker.",
+      "Varken dammar eller återskapade våtmarker ha strandskydd."
     ],
     "title": "Strandskydd",
     "url": "https://www.liberalerna.se/politik/strandskydd",
-    "updateDate": "2026-08-01T13:28:16.482Z",
+    "updateDate": "2026-12-11T23:03:43.255Z",
     "party": "L",
     "subject": "miljo-och-klimat"
   },
@@ -1423,16 +1367,14 @@
   },
   "https://www.liberalerna.se/politik/vindkraft": {
     "opinions": [
-      "Vindkraften har växt fort de senaste åren och ger idag ett betydande tillskott till vår fossilfria elmix. När elbehovet ökar är det vindkraften och kärnkraften som kommer att stå för det mesta av den nya elproduktionen. De konflikter vindkraften skapar måste tas på allvar. Alla blåsiga platser ska inte bebyggas med vindkraft, men en del ska det.",
-      "Vindkraften har växt kraftig. Den står på egna ben och byggs konkurrenskraftigt. Det behövs inga subventioner längre. Det är bra. Energislagen ska ha jämförbara spelregler.",
-      "Utbyggandet av vindkraften behöver fortsätta. Men att vindkraften kräver stora ytor leder till konflikter. Utbyggnaden måste ske i samförstånd med de människor som påverkas. Det ska finnas en verklig möjlighet att göra sin röst hörd.",
-      "Att vindkraften växer betyder att den nu påverkar kraftsystemet mer än tidigare. Det märks genom att elpriset har blivit mer oförutsägbart, vilket skadar ekonomin. För att stabilisera priset – när vindkraftsutbyggnaden fortsätter – behövs det nya elanvändare som hela tiden anpassar sig efter vädret. Det skulle till exempel kunna vara produktion av vätgas som stoppas när det är ont om el.",
-      "Väderberoendet och konkurrensen med andra intressen sätter gränser för vindkraftsutbyggnaden. Vindkraften behöver kombineras med andra fossilfria energislag för att vi ska kunna lita på att få el i tillräcklig mängd när och där vi behöver den.",
-      "För elektrifieringen måste transmissionsnätet byggas ut för den havsbaserade vindkraften. Var utbyggnaden ska ske behöver avgöras utifrån samhällsekonomiska intressen för att säkerställa störst nytta för elsystemet. Det är viktigt att staten har en god kostnadskontroll och ansvarsfull fiskal politik när man investerar i nätutbyggnaden."
+      "Alla fossilfria energislag ska ha jämförbara spelregler.",
+      "Vindkraften står på egna ben och kräver inte längre subventioner.",
+      "Utbyggnaden av vindkraften ska ske i dialog med berörda.",
+      "Transmissionsnätet för den havsbaserade vindkraften måste byggas ut."
     ],
     "title": "Vindkraft",
     "url": "https://www.liberalerna.se/politik/vindkraft",
-    "updateDate": "2026-08-01T13:28:17.360Z",
+    "updateDate": "2026-12-11T23:03:43.239Z",
     "party": "L",
     "subject": "energi"
   },
@@ -1480,14 +1422,15 @@
   },
   "https://www.liberalerna.se/politik/bibliotek": {
     "opinions": [
-      "Bibliotek är mer än en samling böcker till utlåning – där ska man kunna få hjälp att söka information, och stöd att bildas. På många håll fungerar de som lokala kulturcentrum. Därtill har skolbiblioteken en viktig roll för att barn och unga ska upptäcka litteraturen och läsglädjen. Liberalerna vill att alla ska ha tillgång till bibliotek och få hjälp att nyttja dem. De ska vara lugna, rustade och bemannade.",
-      "Få saker är viktigare om man vill ge människor jämlika villkor än att stimulera läsning. En grundläggande läsförmåga är grundläggande för fortsatt lärande och utbildning generellt samt för individens möjligheter i framtida arbetsliv. Vi måste fortsatt satsa på att alla elever oavsett kön ska få en grundläggande läsförmåga oavsett vilka föräldrar de har, i vilken skola de går eller var i landet de bor. Liberalerna vill därför att alla skolor ska ha bra bibliotek med utbildade skolbibliotekarier.",
-      "Böcker ger oss de verktyg vi behöver för att förstå och kunna tolka världen omkring oss. Varje människa ska ha tillgång till denna fantastiska resurs och få hjälp att utnyttja den. För detta är lugna och rustade bibliotek en grundsten. Bibliotek är inte en plats där man får bete sig hur som helst. Den som upprepade gånger missköter sig och stör andra måste därför kunna nekas tillträde. Vi vill därför ha en lag om biblioteksfrid.",
-      "Liberalerna ser att biblioteken har ett värde som sträcker sig långt längre än att vara en plats för en samling böcker. Vi vill att biblioteken ska vara en plats där man ska kunna få hjälp att söka information, och stöd att bildas och utbildas. Det finns framgångsrika lokala exempel där biblioteken fungerar som lokala kulturcentrum. Liberalerna vill satsa pengar för att stärka biblioteken, men även för att säkra möjligheten att köpa in fler böcker och ny litteratur."
+      "Säkerställa att alla elever har tillgång till välutrustade skolbibliotek med utbildade skolbibliotekarier.",
+      "Stärka läsningen och läsförmågan hos alla barn och unga, oavsett bakgrund och bostadsort.",
+      "Satsa på bemannade, trygga och välutrustade bibliotek med lugn studiemiljö.",
+      "Införa en lag om biblioteksfrid som gör det möjligt att neka personer tillträde vid upprepade ordningsstörningar.",
+      "Stärka bibliotekens roll som lokala kultur- och kunskapscentrum samt öka resurserna för inköp av böcker och ny litteratur."
     ],
     "title": "Bibliotek",
     "url": "https://www.liberalerna.se/politik/bibliotek",
-    "updateDate": "2026-08-01T13:28:15.991Z",
+    "updateDate": "2026-12-11T23:03:44.837Z",
     "party": "L",
     "subject": "kultur-media-och-idrott"
   },
@@ -1507,14 +1450,16 @@
   },
   "https://www.liberalerna.se/politik/hogre-utbildning": {
     "opinions": [
-      "Högre utbildning och forskning är ett uttryck för människans kunskapssökande och längtan efter att förstå mer om sig själv och om sin omvärld. Den bidrar till både individens utveckling och kritiska tänkande samt samhällelig och ekonomisk utveckling. Den högre utbildningen generar både kunskap och bildning med ett egenvärde i sig, samtidigt som den förbereder studenter inför nya utmaningar i akademien eller arbetslivet.",
-      "Sverige ska ha höga ambitioner när det gäller högre utbildning, men Liberalerna låter inte en utbyggd högskola ske på bekostnad av kvalitet. Sverige ska ha ett skarpt kvalitetssäkringssystem som underkänner utbildningar som inte håller måttet. De utbildningar som håller mycket hög kvalitet ska ges extra resurser. Den lärarledda undervisningen bör öka.",
-      "En satsning på fler sommarkurser vid högskolor och universitet skulle få en rad positiva effekter. Genomströmningen skulle öka genom att studenterna snabbare skulle kunna avsluta sina studier och de sommarjobb dessa har i dag skulle kunna fyllas av andra arbetslösa ungdomar och andra för vilka enkla jobb är en väg in på arbetsmarknaden.",
-      "Sveriges högre utbildning ska hålla sådan kvalitet att studenter utanför EU söker sig till landets lärosäten. På den globala utbildningsmarknaden konkurrerar svenska universitet med Oxford och Cambridge om de bästa studenterna. För att attrahera och behålla fler utländska studenter som har utbildat sig i Sverige bör dessa ges ökade ekonomiska incitament. Om man som utländsk student tar examen och sedan väljer att arbeta i Sverige ska en del av utbildningsavgiften betalas tillbaka i form av en bosättningsbonus."
+      "Högre utbildning och forskning är ett uttryck för människans kunskapssökande och längtan efter att förstå mer om sig själv och sin omvärld. Den högre utbildningen bidrar till individens utveckling och kritiska tänkande. Samtidigt bidrar den till samhällets ekonomiska och sociala utveckling.",
+      "Högre utbildning ger både kunskap och bildning, som har ett egenvärde. Dessutom förbereder den studenter för nya utmaningar inom akademin eller arbetslivet.",
+      "Sverige ska ha höga ambitioner när det gäller högre utbildning. Liberalerna vill därför inte bygga ut den högre utbildningen på bekostnad av kvaliteten. Sverige ska ha ett skarpt kvalitetssäkringssystem som underkänner utbildningar som inte håller måttet. Utbildningar som håller mycket hög kvalitet ska få extra resurser. Liberalerna vill också öka den lärarledda undervisningen.",
+      "En satsning på fler sommarkurser vid högskolor och universitet skulle få flera positiva effekter. Genomströmningen skulle öka eftersom studenterna snabbare skulle kunna avsluta sina studier. Dessutom skulle andra arbetslösa ungdomar kunna ta de sommarjobb som studenterna har i dag. Det gäller även andra personer för vilka enkla jobb är en väg in på arbetsmarknaden.",
+      "Sveriges högre utbildning ska hålla så hög kvalitet att studenter från länder utanför EU söker sig till landets lärosäten. På den globala utbildningsmarknaden konkurrerar svenska universitet med Oxford och Cambridge om de bästa studenterna.",
+      "För att attrahera och behålla fler utländska studenter som utbildar sig i Sverige vill Liberalerna stärka de ekonomiska incitamenten. Utländska studenter som tar examen och sedan väljer att arbeta i Sverige ska få tillbaka en del av utbildningsavgiften i form av en bosättningsbonus."
     ],
     "title": "Högre utbildning",
     "url": "https://www.liberalerna.se/politik/hogre-utbildning",
-    "updateDate": "2026-08-01T13:28:17.109Z",
+    "updateDate": "2026-12-11T23:03:46.685Z",
     "party": "L",
     "subject": "utbildning"
   },
@@ -1562,21 +1507,6 @@
     "party": "L",
     "subject": "digitalisering-tech-och-ai"
   },
-  "https://www.liberalerna.se/politik/energi-2": {
-    "opinions": [
-      "Svenska elkunder har i decennier kunnat lita på att elen fungerar. Kostnaden har varit låg och priset har gått att förutse. Så är det inte längre. Kapaciteten att producera el, särskilt i söder, är för liten genom den förtida avvecklingen av kärnkraften. Vill vi öka tempot i elektrifieringen och producera mer el måste elskatten sänkas och Sverige bli ett enda elprisområde.",
-      "Klimatomställningen innebär att vi måste sluta använda fossila bränslen om vi ska nå målet om nettonollutsläpp senast 2045. Vi behöver elektrifiera industrin och transportsektorn så långt det går för att lyckas med omställningen. Den fossilfria energin ska byggas ut. Kärnkraft, vattenkraft, sol- och vindenergi har alla olika funktioner i energisystemet och kompletterar varandra.",
-      "Kärnkraften har en särställning då den är det enda fossilfria energislaget som både kan byggas ut i stor skala och som är planerbart. För att elsystemet ska fungera så krävs det elproduktion som kan möta behovet oavsett väder. De hinder som tidigare fanns mot ny kärnkraft är nu avskaffade tack vare Liberalerna. Vi är inte beredda att bygga ny vattenkraft i orörda älvsträckor. De vattenkraftverk som redan finns måste effektiviseras.",
-      "Elmarknaden är omgärdad av regler och politisk styrning som i praktiken gör det väldigt svårt för marknaden att lösa de problem som finns. Lösningen är att investera i planerbar elproduktion där kärnkraften är det enda fossilfria alternativet. De fossilfria kraftslagen måste hanteras teknikneutralt och ska ha jämförbara regler. Investeringar kräver politisk stabilitet. Ingen vågar chansa på att investera när reglerna när som helst kan ändras genom nya subventioner eller skatter riktade mot enskilda kraftslag. Marknadsmodellen behöver kompletteras med en modell för att ersätta de nyttor kraftslagen gör i kraftsystemet utöver att leverera el, t ex stabilitet i elnätet.",
-      "Elpriserna måste sänkas och prisskillnaderna avskaffas. I den finska elmarknadslagen står det inskrivet att elnätet ska skötas så att Finland kan fungera som ett gemensamt elprisområde. Vi vill se ett liknande mål i Sverige att elpriset ska vara samma i hela landet. Idag har flera kommuner i norra Sverige en reducerad elskatt med 20 procent på grund av att uppvärmningskostnaderna är högre jämfört med övriga Sverige. Vi vill utöka avdraget så att det även omfattar de kommuner i södra Sverige som drabbats mest av de höga elpriserna.",
-      "Elpriserna i södra Sverige är höga därför att Tyskland håller uppe priserna i norr för att kunna hålla dem lägre än de annars skulle varit i söder där landets industri ligger. Det är ohållbart och i strid med EU:s regelverk. Sverige bör kräva att EU-kommissionen tvingar Tyskland att införa elprisområden."
-    ],
-    "title": "Energi",
-    "url": "https://www.liberalerna.se/politik/energi-2",
-    "updateDate": "2026-08-01T13:28:17.829Z",
-    "party": "L",
-    "subject": "energi"
-  },
   "https://www.liberalerna.se/politik/forlossningsvard": {
     "opinions": [
       "Införa ett nationellt program för förlossningsvården",
@@ -1592,14 +1522,13 @@
   },
   "https://www.liberalerna.se/politik/ukraina": {
     "opinions": [
-      "Det värsta tänkbara utfallet i kriget är om Ukraina tvingas avstå stora landområden under förnedrande former. Signalen till världens diktaturer hade då varit att den fria världen inte orkar – eller kan stå upp för den regelbaserade liberala världsordningen. Fritt fram för den starke att stjäla från den svage. I Sverige måste vi göra allt vi kan för att Ukraina ska vinna kriget – och Ryssland förlora.",
-      "Ukrainas försvarsförmåga är avgörande för krigets utgång. Omvärldens militära stöd måste fortsätta och det svenska militära stödet i form av avancerade vapensystem och ammunition samt utbildning bör intensifieras. EU måste utveckla en flerårig plan för fortsatt militärt stöd till Ukraina. Vi vill se att EU-länderna åläggs ett krav att bidra med minst 0,5 procent av BNP i stöd till Ukraina.",
-      "Sverige ska tillsammans med övriga EU vara en långsiktig partner i återuppbyggandet av Ukraina. Frysta ryska statstillgångar ska beslagtas och användas för att finansiera återuppbyggnaden. Återuppbyggnaden kommer ta tid och kan inte vänta tills kriget är över. Den måste ske i takt med att landområden befrias och säkras.",
-      "Ukraina hör hemma i den europeiska familjen av demokratier, och måste skyddas mot fortsatt rysk aggression även efter att Ryssland förlorat kriget. Liberalerna vill se en färdplan mot EU-medlemskap, där Ukraina stegvis blir en del av EU:s säkerhetspolitiska samarbete och EU:s inre marknad – och får fullständig frihandel med EU. Ukraina bör så snart som möjligt få observatörsstatus i Europaparlamentet och övriga EU-institutioner. Sverige bör även verka för att Ukraina välkomnas till Nato så snart förutsättningarna för medlemskap är uppfyllda."
+      "Omvärldens militära stöd till Ukraina måste fortsätta.",
+      "Sverige och EU måste hjälpa till med återuppbyggandet av Ukraina.",
+      "Liberalerna vill se en färdplan mot ukrainskt EU-medlemskap."
     ],
     "title": "Ukraina",
     "url": "https://www.liberalerna.se/politik/ukraina",
-    "updateDate": "2026-08-01T13:28:16.284Z",
+    "updateDate": "2026-12-11T23:03:43.134Z",
     "party": "L",
     "subject": "utrikes--och-bistandsfragor"
   },
@@ -1647,15 +1576,15 @@
   },
   "https://www.liberalerna.se/politik/jarnvag": {
     "opinions": [
-      "Efter år av eftersatt underhåll blir nu järnvägen upprustad på allvar. Viktiga stråk kommer bli prioriterade, kapaciteten öka – för en vardag som fungerar, ett starkare näringsliv och ett robust totalförsvar. Allt i enlighet med Liberalernas järnvägspolitik.",
-      "Sveriges järnväg har under lång tid varit präglad av eftersatt underhåll, förseningar och sårbarhet. Detta har drabbat resenärer, näringsliv och samhällsviktiga transporter. Därför tar nu Liberalerna och regeringen ett helhetsgrepp för att vända utvecklingen. Vi vill införa ett gemensamt biljettsystem för all kollektivtrafik i Sverige. Dessutom vill vi göra det enklare att boka utlandsbiljetter för tågresor inom EU. De skandinaviska huvudstäderna ska bli sammanknutna med goda järnvägsförbindelser.",
-      "Upprustningen sker på alla järnvägsflöden, med särskilt fokus på de mest trafikerade och strategiskt viktiga stråken: Stockholm–Göteborg, Stockholm/Hallsberg–Malmö/Köpenhamn, Hallsberg–Luleå och Luleå–Narvik. Samtidigt säkras bibehållen funktion och visst återtagande av underhåll även på övriga delar av järnvägsnätet.",
-      "Infrastrukturplanen som har klar liberal prägel innebär ett tydligt lyft för järnvägen. Eftersatt underhåll ska vara åtgärdad på ett par decennier, omkring 80 procent av nya investeringar går till järnväg och införandet av det nya signalsystemet ERTMS påskyndas. Genom utbyggnad, modernisering och smarta åtgärder som mötesspår, stationsåtgärder och bättre omledningsmöjligheter ökar både kapacitet och robusthet.",
-      "Detta handlar ytterst om vardagen för människor i hela landet – att komma i tid till jobbet, få varor levererade och kunna lita på samhällsviktiga transporter. En fungerande järnväg stärker konkurrenskraften, klimatomställningen och Sveriges totalförsvar. En väl fungerande järnväg är viktig för att Sverige ska nå sina klimatmål och upprätthålla en hög tillgänglighet av järnvägstransporter i hela landet."
+      "Rusta upp Sveriges järnväg och åtgärda det eftersatta underhållet.",
+      "Prioritera järnvägen vid nya infrastrukturinvesteringar.",
+      "Öka järnvägens kapacitet och minska sårbarheten.",
+      "Införa ett gemensamt biljettsystem för all kollektivtrafik i Sverige.",
+      "Knyta samman de skandinaviska huvudstäderna och förenkla tågresandet inom EU."
     ],
     "title": "Järnväg",
     "url": "https://www.liberalerna.se/politik/jarnvag",
-    "updateDate": "2026-08-01T13:28:17.683Z",
+    "updateDate": "2026-12-11T23:03:42.982Z",
     "party": "L",
     "subject": "infrastruktur-och-trafik"
   },
@@ -1812,5 +1741,29 @@
     "updateDate": "2026-08-27T17:29:31.981Z",
     "party": "L",
     "subject": "infrastruktur-och-trafik"
+  },
+  "https://www.liberalerna.se/politik/barns-rattigheter": {
+    "opinions": [
+      "Barn ska kunna vara delaktiga i sin vård och få inflytande i takt med ålder och mognad.",
+      "Vi vill komplettera föräldrabalken med en barnbalk.",
+      "Kamp mot hedersförtryck är mycket viktigt.",
+      "BVC och socialtjänsten behöver förstärka sina hembesöksprogram."
+    ],
+    "title": "Barns rättigheter",
+    "url": "https://www.liberalerna.se/politik/barns-rattigheter",
+    "updateDate": "2026-12-11T23:03:43.171Z",
+    "party": "L"
+  },
+  "https://www.liberalerna.se/politik/energi": {
+    "opinions": [
+      "Öka tempot i elektrifieringen och producera mer el.",
+      "Vi vill ha sänkt elskatt i hela Sverige.",
+      "Gör Sverige till ett enda elprisområde.",
+      "Investera i planerbar fossilfri elproduktion."
+    ],
+    "title": "Energi",
+    "url": "https://www.liberalerna.se/politik/energi",
+    "updateDate": "2026-12-11T23:03:43.314Z",
+    "party": "L"
   }
 }
